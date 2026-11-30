@@ -1,0 +1,9 @@
+{
+  "name": "hainesm6-agent-skills",
+  "description": "hainesm6's personal agent skills.",
+  "version": "0.1.0",
+  "author": {
+    "name": "hainesm6"
+  },
+  "repository": "https://github.com/hainesm6/hainesm6-agent-skills"
+}

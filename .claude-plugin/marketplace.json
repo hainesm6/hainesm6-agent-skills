@@ -1,0 +1,16 @@
+{
+  "name": "hainesm6-agent-skills",
+  "owner": {
+    "name": "hainesm6"
+  },
+  "metadata": {
+    "description": "Personal agent skills for Claude Code, claude.ai, Claude in Chrome and mobile."
+  },
+  "plugins": [
+    {
+      "name": "hainesm6-agent-skills",
+      "source": "./",
+      "description": "hainesm6's personal agent skills."
+    }
+  ]
+}
